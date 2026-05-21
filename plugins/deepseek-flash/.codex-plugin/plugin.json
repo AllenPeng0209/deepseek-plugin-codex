@@ -1,0 +1,41 @@
+{
+  "name": "deepseek-flash",
+  "version": "0.1.0",
+  "description": "Route simple, low-risk Codex tasks to DeepSeek V4 Pro through an OpenAI-compatible API wrapper.",
+  "author": {
+    "name": "AllenPeng0209"
+  },
+  "homepage": "https://api-docs.deepseek.com/",
+  "repository": "https://github.com/AllenPeng0209/deepseek-plugin-codex",
+  "license": "MIT",
+  "keywords": [
+    "deepseek",
+    "codex",
+    "cost",
+    "routing",
+    "delegation",
+    "flash",
+    "pro"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "DeepSeek V4 Pro",
+    "shortDescription": "Delegate simple tasks to DeepSeek V4 Pro",
+    "longDescription": "Adds a conservative router and command-line delegate so Codex can offload simple explanation, rewrite, summarization, and small code-generation prompts to DeepSeek V4 Pro while keeping complex repository edits in Codex. Flash remains available as an explicit lower-cost model alias.",
+    "developerName": "AllenPeng0209",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://api-docs.deepseek.com/",
+    "privacyPolicyURL": "https://www.deepseek.com/privacy",
+    "termsOfServiceURL": "https://www.deepseek.com/terms",
+    "defaultPrompt": [
+      "Use DeepSeek V4 Pro for a simple explanation or rewrite task",
+      "Route this prompt and decide whether it is safe to delegate to DeepSeek"
+    ],
+    "brandColor": "#1F6FEB",
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "deepseek-codex",
+  "owner": {
+    "name": "AllenPeng0209"
+  },
+  "metadata": {
+    "description": "Codex-compatible plugin for delegating simple tasks to DeepSeek V4 Pro.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "deepseek-flash",
+      "description": "Route simple, low-risk tasks to DeepSeek V4 Pro.",
+      "version": "0.1.0",
+      "author": {
+        "name": "AllenPeng0209"
+      },
+      "source": "./plugins/deepseek-flash"
+    }
+  ]
+}
